@@ -1,0 +1,2 @@
+- [Home](https://github.com/GaalexxC/ASAS/wiki/)
+- [Getting Started](https://github.com/GaalexxC/ASAS/wiki/Getting-Started)
