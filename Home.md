@@ -5,18 +5,18 @@ Bash script that automates Nginx, PHP, MySQL, Bind9 DNS, vsFTPd, Mail Server(Pos
 #### Dependencies
 ASAS requires several small applications to function properly such as:
 
-- whiptail(User Interface installed by default on most Debian based systems)
-- language-pack-en-base(Installed by default on most Debian based systems) (Ubuntu bug: ppa:ondrej/phprepo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is addressed in script)
-- software-properties-common
-- build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev (Required for compiling nginx with openSSL from source, only installed if using this option)
+- whiptail (Bash GUI installed by default on most Debian based systems)
+- language-pack-en-base (Installed by default on most Debian based systems) (Ubuntu bug: ppa:ondrej/phprepo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is addressed in script)
+- software-properties-common (apt repository manager)
+- build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
 
 If applicable, dependencies will be installed by script automagically.
   
 #### OS Compatibility
 - Ubuntu Server 14.04 / 15.10 / 16.04 / 16.10 / 17.04 / 17.10
 - Debian 8, 9
-- Removed Ubuntu Server 12.04 (End of Life support)
+- **Removed Ubuntu Server 12.04 (End of Life support)**
 
 #### PHP Support
 - Installer supports PHP 5.6, 7.0, and 7.1
-- Removed PHP 5.4 and 5.5 (End of Life security support)
+- **Removed PHP 5.4 and 5.5 (End of Life security support)**
