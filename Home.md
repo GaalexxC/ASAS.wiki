@@ -17,7 +17,7 @@ Dependencies will be installed by script automagically if applicable.
   
 #### OS Compatibility
 - Ubuntu Server 14.04 / 15.10 / 16.04 / 16.10 / 17.04 / 17.10
-- Debian 9, 9.1
+- Debian 8, 9
 - **_Removed Ubuntu Server 12.04 (End of Life support)_**
 
 #### PHP Support
