@@ -4,6 +4,6 @@
 - [Usage](https://github.com/GaalexxC/ASAS/wiki/Usage)
 ### Main Menu Options
 * [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx)
-   * [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx-Mainline)
-   * [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx-Stable)
-   * [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx-Compiled)
+   * [Nginx Stable](https://github.com/GaalexxC/ASAS/wiki/Nginx-Stable)
+   * [Nginx Mainline](https://github.com/GaalexxC/ASAS/wiki/Nginx-Mainline)
+   * [Nginx Compiled](https://github.com/GaalexxC/ASAS/wiki/Nginx-Compiled)
