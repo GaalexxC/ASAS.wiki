@@ -6,7 +6,7 @@ Bash script that automates Nginx, PHP, MySQL, Bind9 DNS, vsFTPd, Mail Server(Pos
 Initial Release v2.10 Date ???
 
 #### Dependencies
-ASAS requires several small applications to function properly such as:
+ASAS requires several applications to function properly such as:
 
 - **Required** _whiptail_ (Bash GUI installed by default on most Debian based systems)
 - **Required** _language-pack-en-base_ (Installed by default on most Debian based systems) (Ubuntu bug: ppa:ondrej/phprepo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is patched in script)
