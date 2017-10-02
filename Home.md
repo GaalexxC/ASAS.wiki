@@ -20,6 +20,12 @@ Dependencies will be installed by script automagically if applicable.
 - Debian 8.x / 9.x
 - **_Removed Ubuntu Server 12.x (End of Life support)_**
 
+#### Nginx Support
+- Installer supports Nginx stable, mainline, and source builds
+
 #### PHP Support
 - Installer supports PHP 5.6, 7.0, and 7.1
 - **_Removed PHP 5.4 and 5.5 (End of Life security support)_**
+
+#### MySQL Support
+- Installer supports Percona, MariaDB, and Oracle MySQL servers
