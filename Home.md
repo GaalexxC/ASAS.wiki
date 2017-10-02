@@ -16,9 +16,9 @@ ASAS requires several small applications to function properly such as:
 Dependencies will be installed by script automagically if applicable.
   
 #### OS Compatibility
-- Ubuntu Server 14.04 / 15.10 / 16.04 / 16.10 / 17.04 / 17.10
-- Debian 8, 9
-- **_Removed Ubuntu Server 12.04 (End of Life support)_**
+- Ubuntu Server 14.x / 15.x / 16.x / 17.x
+- Debian 8.x / 9.x
+- **_Removed Ubuntu Server 12.x (End of Life support)_**
 
 #### PHP Support
 - Installer supports PHP 5.6, 7.0, and 7.1
