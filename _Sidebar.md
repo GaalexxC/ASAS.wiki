@@ -1,5 +1,6 @@
 - [Home](https://github.com/GaalexxC/ASAS/wiki/)
 - [About](https://github.com/GaalexxC/ASAS/wiki/About)
+- [Compatibility](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 - [Getting Started](https://github.com/GaalexxC/ASAS/wiki/Getting-Started)
 - [Usage](https://github.com/GaalexxC/ASAS/wiki/Usage)
 ### Main Menu Options
