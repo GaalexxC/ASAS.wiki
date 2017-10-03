@@ -21,11 +21,11 @@ Dependencies will be installed by script automagically if applicable.
 - Although not tested should still work for Ubuntu 12.x but doesn't include any support from me as Ubuntu 12.x has reached EOL status
 
 #### Nginx Support
-- Installer supports Nginx stable, mainline, and source builds
+- Installer supports latest Nginx stable, mainline, and source builds
 
 #### PHP Support
-- Installer supports PHP 5.6, 7.0, and 7.1
+- Installer supports latest versions PHP 5.6, 7.0, and 7.1
 - **_Removed PHP 5.4 and 5.5 (End of Life security support)_**
 
 #### MySQL Support
-- Installer supports Percona, MariaDB, and Oracle MySQL servers
+- Installer supports latest stable/release versions Percona, MariaDB, and Oracle MySQL servers
