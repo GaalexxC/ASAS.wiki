@@ -18,7 +18,7 @@ Dependencies will be installed by script automagically if applicable.
 #### OS Compatibility
 - Ubuntu Server 14.x / 15.x / 16.x / 17.x (Fully tested)
 - Debian 7.x / 8.x / 9.x (Fully tested)
-- Should still work for Ubuntu 12.x but isn't supported by me as Ubuntu 12.x has reached EOL status
+- Should work for earlier Ubuntu or Debian releases but is unsupported by me due to EOL status.
 
 #### Nginx Support
 - Installer supports latest Nginx stable, mainline, and source builds
