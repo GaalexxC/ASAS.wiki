@@ -18,7 +18,7 @@ Dependencies will be installed by script automagically if applicable.
 #### OS Compatibility
 - Ubuntu Server Images 14.x / 15.x / 16.x / 17.x (Fully tested)
 - Debian (netinst as server) Images 7.x / 8.x / 9.x (Fully tested)
-- Should work for earlier Ubuntu or Debian releases but is unsupported by me due to EOL status. May even work for other Debian flavors but again unsupported. Others are welcomed to fork/port.
+- Should work for earlier Ubuntu or Debian releases but is unsupported due to EOL status. May even work for other Debian flavors but again unsupported. Others are welcomed to fork/port.
 
 #### Nginx Support
 - Installer supports latest Nginx stable, mainline, and source builds
