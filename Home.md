@@ -1,6 +1,6 @@
 # ASAS Wiki
 
-Bash script that automates Nginx, PHP, MySQL, Bind9 DNS, vsFTPd, Mail Server(Postfix/Dovecot), and User/Domain setup in a couple minutes. For new/fresh servers, existing servers, and local servers (development). Includes security and system tools for a safe and efficient server environment. [Full Details](https://github.com/GaalexxC/ASAS/wiki/About)
+Bash script that automates Nginx, PHP, MySQL, Bind9, vsFTPd, Mail Server(Postfix/Dovecot), and User/Domain setup in a couple minutes. For new/fresh servers, existing servers, and local servers (development IE Win 10 Hyper-V). Includes security and system tools for a safe and efficient server environment. [Full Details](https://github.com/GaalexxC/ASAS/wiki/About)
 
 #### Release
 Initial Release v2.10 coming soon
@@ -18,7 +18,7 @@ Dependencies will be installed by script automagically if applicable.
 #### OS Compatibility
 - Ubuntu Server 14.x / 15.x / 16.x / 17.x (Fully tested)
 - Debian 7.x / 8.x / 9.x (Fully tested)
-- Although not tested should still work for Ubuntu 12.x but doesn't include any support from me as Ubuntu 12.x has reached EOL status
+- Should still work for Ubuntu 12.x but isn't supported by me as Ubuntu 12.x has reached EOL status
 
 #### Nginx Support
 - Installer supports latest Nginx stable, mainline, and source builds
