@@ -2,8 +2,8 @@
 
 Bash script that automates Nginx, PHP, MySQL, Bind9 DNS, vsFTPd, Mail Server(Postfix/Dovecot), and User/Domain setup in a couple minutes. For new/fresh servers, existing servers, and local servers (development). Includes security and system tools for a safe and efficient server environment. [Full Details](https://github.com/GaalexxC/ASAS/wiki/About)
 
-#### Versioning
-Initial Release v2.10 Date ???
+#### Release
+Initial Release v2.10 coming soon
 
 #### Dependencies
 ASAS requires several applications to function properly such as:
