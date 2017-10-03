@@ -16,8 +16,8 @@ ASAS requires several applications to function properly such as:
 Dependencies will be installed by script automagically if applicable.
   
 #### OS Compatibility
-- Ubuntu Server 14.x / 15.x / 16.x / 17.x (Fully tested)
-- Debian (as server) 7.x / 8.x / 9.x (Fully tested)
+- Ubuntu Server Images 14.x / 15.x / 16.x / 17.x (Fully tested)
+- Debian (netinst as server) Images 7.x / 8.x / 9.x (Fully tested)
 - Should work for earlier Ubuntu or Debian releases but is unsupported by me due to EOL status. May even work for other Debian flavors but again unsupported.
 
 #### Nginx Support
