@@ -9,8 +9,8 @@ Initial Release v2.10 coming soon
 ASAS requires several applications to function properly such as:
 
 - **Required** _whiptail_ (Bash GUI installed by default on most Debian based systems)
-- **Required** _language-pack-en-base_ (Installed by default on most Debian based systems) (Ubuntu bug: ppa:ondrej/phprepo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is patched in script)
-- **Required** _software-properties-common_ (apt repository manager)
+- **Required** _language-pack-en-base_ (Installed by default on most Debian based systems) (Ubuntu bug: ppa:ondrej/php repo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is patched in script)
+- **Required** _software-properties-common_ (apt repository manager reuired for ppa:ondrej/php repo add)
 - **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
 
 Dependencies will be installed by script automagically if applicable.
