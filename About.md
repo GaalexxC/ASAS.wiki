@@ -9,6 +9,7 @@ There are many of these type scripts out there but from what I can find this is 
 - Creates all application directories and files where applicable
 - Sets proper permissions (chown/chmod) on all files and directories
 - Is 99.9% whiptailed, only the Nginx source compiler is visible in cli for obvious reasons
+- Keeps logs for most important operations for easy debugging
 - Cleans up after itself leaving system uncluttered
 
 The script is so complete that you can add a new user/domain (using script) and go directly to the site and start developing/building with no additional configuring needed. I made sure everything is covered for immediate access to the your web whether its in production or a development server. There may others out there but I haven't found another script that makes this claim and accomplishes this. Anyone can bash script _apt install Nginx_ but all the other stuff is what is meaningful and most important.
