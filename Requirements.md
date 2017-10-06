@@ -10,6 +10,6 @@ For the most part everything needed is already installed by default on these Deb
 
 - **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
 
-- **Required** _sudo_ (Superuser secure) on Debian for building Nginx from source 
+- **Optional** _sudo_ (Superuser secure) on Debian only for building Nginx from source (installed in Ubuntu by default)
 
 Dependencies will be installed by script automagically if applicable.
