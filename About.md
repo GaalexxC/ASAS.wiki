@@ -1,6 +1,6 @@
 ## What is ASAS?
 
-ASAS is a compilation of bash scripts I have used for nearly 2 decades to administer my Debian based boxes. I prefer Ubuntu but have used Debian from time to time and decided to make this script available for Debian users as well. Its very easy to use, requires minimal knowledge as everything is pretty much done for you so the script is good for seasoned sysadmins as well as novices. I also ported it all to the whiptail GUI (Actually the hardest part) for a very simple to use user interface.
+ASAS [Auto Server Admin Script] is a compilation of bash scripts I have used for nearly 2 decades to administer my Debian based boxes. I prefer Ubuntu but have used Debian from time to time and decided to make this script available for Debian users as well. Its very easy to use, requires minimal knowledge as everything is pretty much done for you so the script is good for seasoned sysadmins as well as novices. I also ported it all to the whiptail GUI (Actually the hardest part) for a very simple to use user interface.
 
 There are many of these type scripts out there but from what I can find this is the only one that does the following:
 - Installs application w/ dependencies if applicable
@@ -8,6 +8,7 @@ There are many of these type scripts out there but from what I can find this is 
 - Configures application with the latest security enhancements
 - Creates all application directories and files where applicable
 - Sets proper permissions (chown/chmod) on all files and directories
+- Is 99.9% whiptailed, only the Nginx source compiler is visible in cli for obvious reasons
 - Cleans up after itself leaving system uncluttered
 
 The script is so complete that you can add a new user/domain (using script) and go directly to the site and start developing/building with no additional configuring needed. I made sure everything is covered for immediate access to the your web whether its in production or a development server. There may others out there but I haven't found another script that makes this claim and accomplishes this. Anyone can bash script _apt install Nginx_ but all the other stuff is what is meaningful and most important.
@@ -66,8 +67,17 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Purge Mail Server  (Wipe Clean)
 
 * Web User & Domain Setup
+   * Create New User/Domain
+   * Remove User/Domain
+   * More to Come
 
 * Security Tools
+   * System Scan
+   * Secure and optimize Kernel
+   * Install and Configure rkhunter
+   * Install and Configure fail2ban
+   * More to Come
 
 * System Tools
    * Backups
+   * More to Come
