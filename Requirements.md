@@ -1,1 +1,13 @@
 ## ASAS Requirements
+
+For the most part everything needed os installed by default on these Debian based systems so this wasnt a major handup. I didnt want the user to have to install lots of applications to get this working, reason why I didnt go with Dialoge even with its expanded features.
+
+- **Required** _whiptail_ (Bash GUI installed by default on Debian based systems)
+
+- **Required** _language-pack-en-base_ (Installed by default on Debian based systems) (Ubuntu bug: ppa:ondrej/php repo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is patched in script)
+
+- **Required** _software-properties-common_ (apt repository manager for ppa:ondrej/php repo add)
+
+- **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
+
+Dependencies will be installed by script automagically if applicable.
