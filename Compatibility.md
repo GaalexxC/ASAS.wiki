@@ -16,7 +16,7 @@
 More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/Releases)
 
 * Debian Support
-  * Debian 8
+  * Debian 8.x
   * Debian 9
   * Debian 9.1
   * Future releases will be supported once @ Stable
