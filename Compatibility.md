@@ -5,10 +5,10 @@
  ASAS is meant for server environments so make sure to use server images (Ubuntu) or Netinst as server (Debian) IE: no desktop applications or print server installed. Dont use graphical install for Debian not suitable for servers.
 
 * Ubuntu Support
-  * Ubuntu 14.04.5
-  * Ubuntu 16.04.3
+  * Ubuntu 14.04.x
+  * Ubuntu 16.04.x
   * Ubuntu 17.04
-  * Ubuntu 17.10 beta 2
+  * Ubuntu 17.10 beta x
   * _Ubuntu 18.04 will be supported once released @ Stable_
   * Ubuntu 16.10, 15.10, 15.04, and 14.10, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
   * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
