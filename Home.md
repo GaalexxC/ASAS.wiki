@@ -8,7 +8,7 @@ Initial Release v2.10 in development
 #### Dependencies
 ASAS requires several small applications to function properly. I tried my best to make this a no install dependent script and for the most part it is unless you use the compile Nginx from source option, no choice but to install the gcc family of applications to achieve this.
 
-Further info on the requirements can be found [here][https://github.com/GaalexxC/ASAS/wiki/Requirements]
+Further info on the requirements can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
 #### OS Compatibility
 - **Ubuntu Server Images 14.x / 16.x / 17.x (Fully tested)**
