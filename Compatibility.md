@@ -8,7 +8,6 @@
   * Ubuntu 14.04.5
   * Ubuntu 16.04.3
   * Ubuntu 17.04
-  * Ubuntu 17.04
   * Ubuntu 17.10 beta 2
   * _Ubuntu 18.04 will be supported once released @ Stable_
   * Ubuntu 16.10, 15.10, 15.04, and 14.10, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
