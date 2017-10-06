@@ -19,26 +19,55 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Build Nginx source with Openssl
    * Remove Nginx (Preserves Configurations
    * Purge Nginx (Wipe Clean)
-   * Clean Source Build (Archives Configurations
+   * Clean Source Build (Archives Configurations)
    * Generate 2048bit Diffie-Hellman (Required for Nginx SSL/TLS)
 
 * PHP Installer (PHP5 - PHP7)
    * PHP 7.1
    * PHP 7.0 (Recommended)
    * PHP 5.6
-   * Configure and Secure PHP.ini (Recommended)
+   * Optimize and Secure php.ini (Recommended)
    * Remove PHP (Preserves Configurations)
    * Purge PHP (Wipe Clean)
 
 * MySQL Installer (Percona-MariaDB-Oracle)
+   * Percona MySQL Server 5.7 (Recommended)
+   * MariaDB MySQL Server 10.2
+   * Oracle MySQL Server 5.7
+   * Optimize and Secure my.cnf (Recommended)
+   * Remove MySQL (Preserves Configurations)
+   * Purge MySQL (Wipe Clean)
+
 * Bind9 DNS Installer (Configure-Secure)
+   * Install and Configure Bind9
+   * Optimize and secure DNS server
+   * Add new domain
+   * Remove Bind9 (Preserves Configurations)
+   * Purge Bind9 (Wipe Clean)
+
 * vsFTPd Installer (Configure-Secure)
+   * Install vsFTPd
+   * Optimize and secure FTP server
+   * Remove vsFTPd (Preserves Configurations)
+   * Purge vsFTPd (Wipe Clean)
+
 * Mail Server Installer (Postfix-Dovecot)
+   * Install and Configure Postfix
+   * Install and Configure Dovecot w/Dovecot Sieve
+   * Install and Configure Postgrey
+   * Install and Configure Spamassassin
+   * Install and Configure Amavisd-new
+   * Install and Configure Opendkim
+   * Install and Configure Pyzor
+   * Install and Configure Razor
+   * Install and Configure DCC
+   * Install and Configure Clamav
+   * Remove Mail Server (Preserves Configurations)
+   * Purge Mail Server  (Wipe Clean)
+
 * Web User & Domain Setup
+
 * Security Tools
+
 * System Tools
--
--
--
---
--
+   * Backups
