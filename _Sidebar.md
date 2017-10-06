@@ -11,6 +11,7 @@
    * [Nginx Stable](https://github.com/GaalexxC/ASAS/wiki/Nginx-Stable)
    * [Nginx Mainline](https://github.com/GaalexxC/ASAS/wiki/Nginx-Mainline)
    * [Nginx Compiled](https://github.com/GaalexxC/ASAS/wiki/Nginx-Compiled)
+   * [Nginx Configuration](https://github.com/GaalexxC/ASAS/wiki/Nginx-Configuration)
    * [Diffie-Hellman](https://github.com/GaalexxC/ASAS/wiki/Diffie-Hellman)
    * [Nginx Uninstall](https://github.com/GaalexxC/ASAS/wiki/Nginx-Uninstall)
 * [PHP](https://github.com/GaalexxC/ASAS/wiki/PHP)
