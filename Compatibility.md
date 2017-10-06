@@ -1,0 +1,27 @@
+## ASAS Compatibility
+
+ ASAS is compatible with all Debian and Ubuntu versions that support the new apt binary. For Ubuntu that support began with 14.x and Debian 8.x. The script is fully tested on these releases and their Descendants. I will only support releases that are still supported via security updates by the maintainer although the script may still work on EOL (End of Life) releases it is not recommended to use these releases in any environment, upgrade dammit!
+
+ ASAS is meant for server environments so make sure to use server images (Ubuntu) or Netinst as server (Debian) no desktop applications or print server installed.
+
+* Ubuntu Support
+  * Ubuntu 14.04.5
+  * Ubuntu 16.04.3
+  * Ubuntu 17.04
+  * Ubuntu 17.04
+  * Ubuntu 17.10 beta 2
+  * _Ubuntu 18.04 will be supported once released @ Stable_
+  * Ubuntu 16.10, 15.10, 15.04, and 14.10, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
+  * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
+
+More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/Releases)
+
+* Debian Support
+  * Debian 8
+  * Debian 9
+  * Debian 9.1
+  * Releases before Debian 8 do not support apt binary and therefore are incompatible.
+
+More info on Debian support and EOL can be found [here](https://wiki.debian.org/DebianReleases)
+
+I will not support, for modification, any release that has surpassed EOL status. If anyone would like to port or fork for other Debian based systems be my guest. if you MUSt have this for an older release you can start by altering every instance of apt to apt-get, but its not worth the trouble believe me, just upgrade already.
