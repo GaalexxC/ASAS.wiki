@@ -4,7 +4,7 @@
 - [Testing](https://github.com/GaalexxC/ASAS/wiki/Testing)
 - [Getting Started](https://github.com/GaalexxC/ASAS/wiki/Getting-Started)
 - [Usage](https://github.com/GaalexxC/ASAS/wiki/Usage)
-* [Forking/Porting](https://github.com/GaalexxC/ASAS/wiki/Forking)
+- [Forking/Porting](https://github.com/GaalexxC/ASAS/wiki/Forking)
 ### Main Menu Options
 * [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx)
    * [Nginx Stable](https://github.com/GaalexxC/ASAS/wiki/Nginx-Stable)
