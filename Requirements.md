@@ -1,6 +1,6 @@
 ## ASAS Requirements
 
-For the most part everything needed os installed by default on these Debian based systems so this wasnt a major handup. I didnt want the user to have to install lots of applications to get this working, reason why I didnt go with Dialoge even with its expanded features.
+For the most part everything needed is already installed by default on these Debian based systems so this wasn't a major issue. I didn't want the user to have to install lots of applications to get this working, one of the reasons why I didn't go with Dialog even with its much expanded features.
 
 - **Required** _whiptail_ (Bash GUI installed by default on Debian based systems)
 
