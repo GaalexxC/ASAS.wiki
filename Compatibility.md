@@ -1,6 +1,6 @@
 ## ASAS Compatibility
 
- ASAS is compatible with all Debian and Ubuntu versions that support the new apt binary. For Ubuntu that support began with 14.x and Debian 8.x. The script is fully tested on these releases and their Descendants. I will only support releases that are still supported via security updates by the maintainer although the script may still work on EOL (End of Life) releases it is not recommended to use these releases in any environment, upgrade dammit!
+ ASAS is compatible with all Debian and Ubuntu versions that support the new apt binary. For Ubuntu that support began with 14.x and Debian 8.x. The script is fully tested on these releases and their descendants. I will only support releases that are still supported via security updates by the maintainer although the script may still work on EOL (End of Life) releases it is not recommended to use these releases in any environment, upgrade dammit!
 
  ASAS is meant for server environments so make sure to use server images (Ubuntu) or Netinst as server (Debian) IE: no desktop applications or print server installed. Dont use graphical install for Debian not suitable for servers.
 
