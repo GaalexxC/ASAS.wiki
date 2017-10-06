@@ -11,6 +11,8 @@
    * [Nginx Stable](https://github.com/GaalexxC/ASAS/wiki/Nginx-Stable)
    * [Nginx Mainline](https://github.com/GaalexxC/ASAS/wiki/Nginx-Mainline)
    * [Nginx Compiled](https://github.com/GaalexxC/ASAS/wiki/Nginx-Compiled)
+   * [Diffie-Hellman](https://github.com/GaalexxC/ASAS/wiki/Diffie-Hellman)
+   * [Nginx Uninstall](https://github.com/GaalexxC/ASAS/wiki/Nginx-Uninstall)
 * [PHP](https://github.com/GaalexxC/ASAS/wiki/PHP)
    * [PHP 5.6](https://github.com/GaalexxC/ASAS/wiki/PHP-56)
    * [PHP 7.0](https://github.com/GaalexxC/ASAS/wiki/PHP-70)
