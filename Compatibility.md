@@ -4,7 +4,7 @@
 
  ASAS is meant for server environments so make sure to use server images (Ubuntu) or Netinst as server (Debian) IE: no desktop applications or print server installed. Dont use graphical install for Debian not suitable for servers.
 
-* Ubuntu Support
+* **Ubuntu Support**
   * Ubuntu 14.04.x
   * Ubuntu 16.04.x
   * Ubuntu 17.04
@@ -15,7 +15,7 @@
 
 More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/Releases)
 
-* Debian Support
+* **Debian Support**
   * Debian 8.x
   * Debian 9
   * Debian 9.1
@@ -24,4 +24,4 @@ More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/
 
 More info on Debian support and EOL can be found [here](https://wiki.debian.org/DebianReleases)
 
-I will not support, for modification, any release that has surpassed EOL status. If anyone would like to port or fork for other Debian based systems be my guest. if you MUSt have this for an older release you can start by altering every instance of apt to apt-get, but its not worth the trouble believe me, just upgrade already.
+ _I will not support, for modification, any release that has surpassed EOL status. If anyone would like to port or fork for other Debian based systems be my guest. if you MUST have this for an older release you can start by altering every instance of apt to apt-get, but its not worth the trouble believe me, just upgrade already._
