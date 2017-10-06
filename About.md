@@ -1,6 +1,6 @@
 ## What is ASAS?
 
-ASAS is a compilation of bash scripts I have used for nearly 2 decades to administer my Debian based boxes. I prefer Ubuntu but have used Debian from time to time and decided to make this script available for Debian users as well. Its very easy to use, requires minimal knowledge as everything is pretty much done for you so the script is good for seasoned sysadmins as well as novices.
+ASAS is a compilation of bash scripts I have used for nearly 2 decades to administer my Debian based boxes. I prefer Ubuntu but have used Debian from time to time and decided to make this script available for Debian users as well. Its very easy to use, requires minimal knowledge as everything is pretty much done for you so the script is good for seasoned sysadmins as well as novices. I also ported it all to the whiptail GUI (Actually the hardest part) for a very simple to use user interface.
 
 There are many of these type scripts out there but from what I can find this is the only one that does the following:
 - Installs application w/ dependencies if applicable
@@ -41,7 +41,7 @@ The script is so complete that you can add a new user/domain (using script) and 
 * Bind9 DNS Installer (Configure-Secure)
    * Install and Configure Bind9
    * Optimize and secure DNS server
-   * Add new domain
+   * Add New Domain
    * Remove Bind9 (Preserves Configurations)
    * Purge Bind9 (Wipe Clean)
 
