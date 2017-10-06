@@ -6,14 +6,9 @@ Bash script that automates Nginx, PHP, MySQL, Bind9, vsFTPd, Mail Server(Postfix
 Initial Release v2.10 in development
 
 #### Dependencies
-ASAS requires several applications to function properly such as:
+ASAS requires several small applications to function properly. I tried my best to make this a no install dependent script and for the most part it is unless you use the compile Nginx from source option, no choice but to install the gcc family of applications to achieve this.
 
-- **Required** _whiptail_ (Bash GUI installed by default on most Debian based systems)
-- **Required** _language-pack-en-base_ (Installed by default on most Debian based systems) (Ubuntu bug: ppa:ondrej/php repo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is patched in script)
-- **Required** _software-properties-common_ (apt repository manager for ppa:ondrej/php repo add)
-- **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
-
-Dependencies will be installed by script automagically if applicable. Further info on dependencies can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
+Further info on the requirements can be found [here][https://github.com/GaalexxC/ASAS/wiki/Requirements]
   
 #### OS Compatibility
 - **Ubuntu Server Images 14.x / 16.x / 17.x (Fully tested)**
