@@ -13,9 +13,30 @@ There are many of these type scripts out there but from what I can find this is 
 The script is so complete that you can add a new user/domain (using script) and go directly to the site and start developing/building with no additional configuring needed. I made sure everything is covered for immediate access to the your web whether its in production or a development server. There may others out there but I haven't found another script that makes this claim and accomplishes this. Anyone can bash script _apt install Nginx_ but all the other stuff is what is meaningful and most important.
 
 #### Main Menu
-- Nginx Installer
-  -Nginx Mainline Install
--
+* Nginx Installer (Stable/Mainline/Compiled)
+   * Nginx Latest Mainline (Recommended)
+   * Nginx Latest Stable
+   * Build Nginx source with Openssl
+   * Remove Nginx (Preserves Configurations
+   * Purge Nginx (Wipe Clean)
+   * Clean Source Build (Archives Configurations
+   * Generate 2048bit Diffie-Hellman (Required for Nginx SSL/TLS)
+
+* PHP Installer (PHP5 - PHP7)
+   * PHP 7.1
+   * PHP 7.0 (Recommended)
+   * PHP 5.6
+   * Configure and Secure PHP.ini (Recommended)
+   * Remove PHP (Preserves Configurations)
+   * Purge PHP (Wipe Clean)
+
+* MySQL Installer (Percona-MariaDB-Oracle)
+* Bind9 DNS Installer (Configure-Secure)
+* vsFTPd Installer (Configure-Secure)
+* Mail Server Installer (Postfix-Dovecot)
+* Web User & Domain Setup
+* Security Tools
+* System Tools
 -
 -
 -
