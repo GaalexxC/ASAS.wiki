@@ -13,13 +13,13 @@ ASAS requires several applications to function properly such as:
 - **Required** _software-properties-common_ (apt repository manager for ppa:ondrej/php repo add)
 - **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
 
-Dependencies will be installed by script automagically if applicable.
+Dependencies will be installed by script automagically if applicable. Further info on dependencies can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
 #### OS Compatibility
 - **Ubuntu Server Images 14.x / 16.x / 17.x (Fully tested)**
 - **Debian (netinst as server) Images 8.x / 9.x (Fully tested)**
 
-More info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
+Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
 #### Nginx Support
 - Installer supports latest Nginx stable, mainline, and source builds
