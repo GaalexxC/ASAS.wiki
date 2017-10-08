@@ -13,7 +13,7 @@ _Running containers on Win 10 Hyper-V (8.2)_
 No UFEI support on the test box so no efi boot partition needed
 
 **Tested Ubuntu Versions:**
-- ubuntu-14.04.5-server-amd64
+- ~~ubuntu-14.04.5-server-amd64~~ No longer supported (EOL Status)
 - ubuntu-16.04.3-server-amd64
 - ubuntu-17.04-server-amd64
 - ubuntu-17.10-server-amd64 Beta 2 (Limited)
