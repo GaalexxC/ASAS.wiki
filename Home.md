@@ -11,7 +11,7 @@ ASAS requires several small applications to function properly. I tried my best t
 Further info on the requirements can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
 #### OS Compatibility
-- **Ubuntu Server Images 14.x / 16.x / 17.x (Fully tested)**
+- **Ubuntu Server Images 16.x / 17.x (Fully tested)**
 - **Debian (netinst as server) Images 8.x / 9.x (Fully tested)**
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
