@@ -4,11 +4,11 @@ ASAS was tested on, ironically, Windows 10. Such a great testing environment usi
 
 _Running containers on Win 10 Hyper-V (8.2)_
 
-**Used a pretty standard, ho hum partitioning (100GB containers)**
+**Used a pretty standard, ho hum partitioning (50GB containers)**
 - 20GB    ext4 /    sda2
 - 20GB    swap
 - 250MB   ext4 /boot sda1
-- 60.75GB ext4 /home sda4
+- 9.75GB ext4 /home sda4
 
 No UFEI support on the test box so no efi boot partition needed
 
