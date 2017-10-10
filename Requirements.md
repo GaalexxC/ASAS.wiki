@@ -12,6 +12,8 @@ For the most part everything needed is already installed by default on these Deb
 
 #### Debian Specific
 
+- **Required** _curl_ (Fetch signing key) on Debian only for installing Nginx Mainline/Stable (installed in Ubuntu by default)
+
 - **Optional** _sudo_ (Superuser secure) on Debian only for building Nginx from source (installed in Ubuntu by default)
 
 Dependencies will be installed by script automagically if applicable.
