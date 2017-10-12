@@ -3,6 +3,7 @@
 - [Compatibility](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 - [Requirements](https://github.com/GaalexxC/ASAS/wiki/Requirements)
 - [Testing](https://github.com/GaalexxC/ASAS/wiki/Testing)
+- [Current State](https://github.com/GaalexxC/ASAS/wiki/Current-State)
 - [Getting Started](https://github.com/GaalexxC/ASAS/wiki/Getting-Started)
 - [Usage](https://github.com/GaalexxC/ASAS/wiki/Usage)
 - [Forking/Porting](https://github.com/GaalexxC/ASAS/wiki/Forking)
