@@ -10,4 +10,4 @@
 * ToDo
   * Definitely have to optimize code bit more
   * Combining some functions/operations still possible
-  * Code cleanup pending
+  * Code cleanup
