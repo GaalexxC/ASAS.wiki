@@ -8,7 +8,7 @@
   * ~~Ubuntu 14.04.x~~ No longer supported (EOL Status)
   * Ubuntu 16.04
   * Ubuntu 17.04
-  * Ubuntu 17.10 beta 2
+  * Ubuntu 17.10 beta 2 (Nginx Compile Only! Stable and Mainline not compatible for Nginx yet)
   * _Ubuntu 18.04 will be supported once released @ Stable_
   * Ubuntu 16.10, 15.10, and 15.04, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
   * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
