@@ -6,7 +6,7 @@
 
 * **Ubuntu Support**
   * ~~Ubuntu 14.04.x~~ No longer supported (EOL Status)
-  * Ubuntu 16.04.x
+  * Ubuntu 16.04
   * Ubuntu 17.04
   * Ubuntu 17.10 beta 2
   * _Ubuntu 18.04 will be supported once released @ Stable_
