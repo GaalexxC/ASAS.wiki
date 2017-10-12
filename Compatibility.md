@@ -9,7 +9,6 @@
   * Ubuntu 16.04
   * Ubuntu 17.04
   * **LIMITED!** Ubuntu 17.10 beta 2 (Nginx Source Compile Only! Nginx Stable and Mainline not available yet)
-
   * Ubuntu 16.10, 15.10, and 15.04, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
   * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
 
