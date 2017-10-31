@@ -64,6 +64,7 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Install and Configure Razor
    * Install and Configure DCC
    * Install and Configure Clamav
+   * Install and Configure PostfixAdmin
    * Remove Mail Server (Preserves Configurations)
    * Purge Mail Server  (Wipe Clean)
 
