@@ -10,7 +10,7 @@ _Running containers on Win 10 Hyper-V (8.2)_
 - 250MB   ext4 /boot sda1
 - 9.75GB ext4 /home sda4
 
-No UFEI support on the test box so no efi boot partition needed
+No UFEI support on the test box so no efi boot partition was created
 
 **Tested Ubuntu Versions:**
 - ~~ubuntu-14.04.5-server-amd64~~ No longer supported (EOL Status)
