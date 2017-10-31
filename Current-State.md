@@ -13,10 +13,10 @@
   * Code cleanup
 
 ##### PHP Installer whiptailing
-- Currently Processing functions as of 10/31/17
+- Currently writing functions as of 10/31/17
 
 ##### MySQL Installer whiptailing
-- Currently Processing functions as of 10/31/17
+- Currently writing functions as of 10/31/17
 
 ##### vsFTPd Installer whiptailing
-- Currently Processing functions as of 10/31/17
+- Currently writing functions as of 10/31/17
