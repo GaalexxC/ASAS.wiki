@@ -8,7 +8,7 @@ There are many of these type scripts out there but from what I can find this is 
 - Configures application with the latest security enhancements
 - Creates all application directories and files where applicable
 - Sets proper permissions (chown/chmod) on all files and directories
-- Is 99.9% whiptailed, only the Nginx source compiler is visible in cli for obvious reasons
+- Is 99.9% whiptailed, only the whiptail check is using standard CLI (Whiptail should be installed by default on all tested/compatible systems anyway so I may remove this check in future)
 - Keeps logs for most important operations for easy debugging
 - Cleans up after itself leaving system uncluttered
 
