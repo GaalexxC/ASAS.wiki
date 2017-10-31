@@ -6,7 +6,7 @@ Bash script that automates Nginx, PHP, MySQL, Bind9, vsFTPd, Mail Server(Postfix
 Initial Release v2.10 in development
 
 #### Dependencies
-ASAS requires several small applications to function properly. I tried my best to make this a no install dependent script and for the most part it is unless you use the compile Nginx from source option, no choice but to install the gcc family of applications to achieve this.
+ASAS requires several small applications to function properly. I tried my best to make this a no install dependent script and for the most part it is unless you use the compile Nginx from source option, no choice but to install the build-essential/gcc family of applications to achieve this.
 
 Further info on the requirements can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
@@ -21,7 +21,7 @@ Further info on compatibility can be found [here](https://github.com/GaalexxC/AS
 
 #### PHP Support
 - Installer supports latest versions PHP 5.6, 7.0, and 7.1
-- **_Removed PHP 5.4 and 5.5 (End of Life security support)_**
+- **_Removed PHP 5.4 and 5.5 (EOL security support)_**
 
 #### MySQL Support
 - Installer supports latest stable/release versions Percona, MariaDB, and Oracle MySQL servers
