@@ -1,6 +1,6 @@
 ## Current State of Development
 
-##### Nginx Installer whiptailed
+##### Nginx Installer
 - 100% functional as of 10/11/17
 - Completed for Ubuntu 16.04 and 17.04
 - Ubuntu 17.10 Nginx source build only (No repos for stable or mainline available yet)
@@ -12,11 +12,17 @@
   * Combining some functions/operations still possible
   * Code cleanup
 
-##### PHP Installer whiptailing
-- Currently writing functions as of 10/31/17
+##### PHP Installer
+- 50% as of 11/06/17
 
-##### MySQL Installer whiptailing
-- Currently writing functions as of 10/31/17
+##### MySQL Installer
+- 5% as of 11/06/17
 
-##### vsFTPd Installer whiptailing
-- Currently writing functions as of 10/31/17
+##### vsFTPd Installer
+- 99% as of 11/06/17
+
+##### Bind9 Installer
+- 0% as of 11/06/17
+
+##### Mail Server Installer
+- 0% as of 11/06/17
