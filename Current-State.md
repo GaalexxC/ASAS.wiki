@@ -19,7 +19,14 @@
 - 5% as of 11/06/17
 
 ##### vsFTPd Installer
-- 99% as of 11/06/17
+- 100% functional as of 11/07/17
+- Completed for Ubuntu 16.x and 17.x
+- Completed for Debian 8.x and 9.x
+- All functions working properly
+
+* ToDo
+  * Optimize
+  * Code cleanup
 
 ##### Bind9 Installer
 - 0% as of 11/06/17
