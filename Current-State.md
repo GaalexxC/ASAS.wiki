@@ -1,5 +1,10 @@
 ## Current State of Development
 
+##### ASAS Script
+- Access Checks 100% functional
+- Installer 100% functional
+- Source Updates 100% functional
+
 ##### Nginx Installer
 - 100% functional as of 10/11/17
 - Completed for Ubuntu 16.04 and 17.04
