@@ -1,9 +1,9 @@
 ## Current State of Development
 
 ##### ASAS Script
-- Access/Compatibility Checks 100% functional
-- Installer 100% functional
-- Source Updates 100% functional
+- System Detect/Checks 100% functional
+- ASAS System Installer 100% functional
+- ASAS System Updater  100% functional
 
 ##### Nginx Installer
 - 100% functional as of 10/11/17
