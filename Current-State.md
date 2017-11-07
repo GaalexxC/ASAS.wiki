@@ -5,6 +5,10 @@
 - ASAS System Installer 100% functional
 - ASAS System Updater  100% functional
 
+* ToDo
+  * Improve upon, simplify, and extend code.
+  * Remove whiptail check?
+
 ##### Nginx Installer
 - 100% functional as of 10/11/17
 - Completed for Ubuntu 16.04 and 17.04
