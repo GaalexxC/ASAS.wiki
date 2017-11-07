@@ -25,6 +25,7 @@
 - All functions working properly
 
 * ToDo
+  * Add more configuration settings in future
   * Optimize
   * Code cleanup
 
