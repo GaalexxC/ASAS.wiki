@@ -6,7 +6,7 @@
 - ASAS System Updater  100% functional
 
 * ToDo
-  * Improve upon, simplify, and extend code.
+  * Improve upon, simplify while extending code.
   * Remove whiptail check?
 
 ##### Nginx Installer
