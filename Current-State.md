@@ -17,7 +17,7 @@
 - All functions working properly
 
 * ToDo
-  * nginx/PPA for 17.10? Hmmmm, unofficial development releases waiting a bit more for the officials.
+  * nginx/PPA for 17.10? Unofficial development releases waiting a bit more for the officials.
   * Definitely have to optimize code bit more
   * Combining some functions/operations still possible
   * Code cleanup
