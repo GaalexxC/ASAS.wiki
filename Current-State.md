@@ -1,7 +1,7 @@
 ## Current State of Development
 
 ##### ASAS Script
-- Access Checks 100% functional
+- Access/Compatibility Checks 100% functional
 - Installer 100% functional
 - Source Updates 100% functional
 
