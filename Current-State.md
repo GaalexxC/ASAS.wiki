@@ -1,4 +1,4 @@
-## Current State of Development
+# 30% towards stable release
 
 ##### ASAS Script
 - System Detect/Checks 100% functional
