@@ -23,7 +23,7 @@
   * Code cleanup
 
 ##### PHP Installer
-- 50% as of 11/06/17
+- 80% as of 11/08/17
 
 ##### MySQL Installer
 - 5% as of 11/06/17
