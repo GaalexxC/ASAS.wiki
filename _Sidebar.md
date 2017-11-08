@@ -8,7 +8,7 @@
 - [Usage](https://github.com/GaalexxC/ASAS/wiki/Usage)
 - [Forking/Porting](https://github.com/GaalexxC/ASAS/wiki/Forking)
 ### Main Menu Options
-* [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx)
+* [Nginx](https://github.com/GaalexxC/ASAS/wiki/Nginx-Installer)
    * [Nginx Stable](https://github.com/GaalexxC/ASAS/wiki/Nginx-Stable)
    * [Nginx Mainline](https://github.com/GaalexxC/ASAS/wiki/Nginx-Mainline)
    * [Nginx Compiled](https://github.com/GaalexxC/ASAS/wiki/Nginx-Compiled)
