@@ -17,7 +17,7 @@ This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.
 ### Configure vsFTPd Settings
 
 Basic vsFTPd settings that admin can edit/change from installer. I plan to add some more in future.
-Edit /etc/vsftpd.conf manually for extended options in the meantime.
+Edit /etc/vsftpd.conf manually for extended options in the meantime especially SSL settings.
 
 * Server Listening Port (Default:23452)
 * IPv4 Listen Address (Default:None)
