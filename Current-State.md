@@ -34,6 +34,9 @@
   * Configuration settings (php.ini)
   * Code cleanup
 
+##### User / Domain Creator
+- 0% as of 11/08/17
+
 ##### MySQL Installer
 - 5% as of 11/06/17
 
