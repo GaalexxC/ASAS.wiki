@@ -25,10 +25,12 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Generate 2048bit Diffie-Hellman (Required for Nginx SSL/TLS)
 
 * PHP Installer (PHP5 - PHP7)
-   * PHP 7.1
-   * PHP 7.0 (Recommended)
+   * PHP 7.2 (NEW 11/08/17)
+   * PHP 7.1 (Recommended)
+   * PHP 7.0
    * PHP 5.6
-   * Optimize and Secure php.ini (Recommended)
+   * Configure PHP Settings
+   * Backup Config (php.ini)
    * Remove PHP (Preserves Configurations)
    * Purge PHP (Wipe Clean)
 
@@ -49,7 +51,8 @@ The script is so complete that you can add a new user/domain (using script) and 
 
 * vsFTPd Installer (Configure-Secure)
    * Install vsFTPd
-   * Optimize and secure FTP server
+   * Configure vsFTPd Settings
+   * Backup Config (vsftpd.conf)
    * Remove vsFTPd (Preserves Configurations)
    * Purge vsFTPd (Wipe Clean)
 
