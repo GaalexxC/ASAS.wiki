@@ -18,6 +18,8 @@ This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.
 Basic vsFTPd settings that admin can edit/change from installer. I plan to add some more in future.
 Edit /etc/vsftpd.conf manually for extended options in the meantime especially SSL settings.
 
+By default we enabled IPv4 listen only but this can be edited simply by enabling via Enable IPv6 Listen. When IPv6 enabled it will listen on both IPv4 and IPv6.
+
 * Server Listening Port (Default:23452)
 * IPv4 Listen Address (Default:None)
 * Enable IPv6 Listen (Default:Disabled)
