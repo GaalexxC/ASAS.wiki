@@ -2,12 +2,18 @@
 
 - Main Menu
    - [Install vsFTPd](#Install-vsFTPd)
-   - Configure vsFTPd Settings
-   - Backup Config (vsftpd.conf)
-   - Remove vsFTPd (Config Saved)
-   - Purge vsFTPd (Wipe Clean)
-   - Return to Main Menu
+   - [Configure vsFTPd Settings](#Configure-vsFTPd-Settings)
+   - [Backup Config (vsftpd.conf)](#Backup-Config)
+   - [Remove vsFTPd (Config Saved)](#Remove-vsFTPd)
+   - [Purge vsFTPd (Wipe Clean)](#Purge-vsFTPd)
+   - [Return to Main Menu](#Main-Menu)
    - Exit
 
 ### Install vsFTPd
+
+This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers.
+
+
+### Configure vsFTPd Settings
+
 This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers.
