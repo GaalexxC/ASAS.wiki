@@ -2,7 +2,7 @@
 
 - Main Menu
    - [Install vsFTPd](#install-vsftpd)
-   - [Configure vsFTPd Settings](#configure-vsFftpd-settings)
+   - [Configure vsFTPd Settings](#configure-vsftpd-settings)
    - [Backup Config (vsftpd.conf)](#backup-config)
    - [Remove vsFTPd (Config Saved)](#remove-vsftpd)
    - [Purge vsFTPd (Wipe Clean)](#purge-vsftpd)
