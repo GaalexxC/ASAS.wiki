@@ -24,7 +24,7 @@
    * [MariaDB](https://github.com/GaalexxC/ASAS/wiki/MariaDB)
    * [Oracle](https://github.com/GaalexxC/ASAS/wiki/Oracle)
 * [Bind9 DNS](https://github.com/GaalexxC/ASAS/wiki/Bind9-DNS)
-* [vsFTPd](https://github.com/GaalexxC/ASAS/wiki/vsFTPd)
+* [vsFTPd](https://github.com/GaalexxC/ASAS/wiki/vsFTPd-Installer)
 * [Mail Server](https://github.com/GaalexxC/ASAS/wiki/Mail-Server)
    * [Postfix](https://github.com/GaalexxC/ASAS/wiki/Postfix)
    * [Dovecot](https://github.com/GaalexxC/ASAS/wiki/Dovecot)
