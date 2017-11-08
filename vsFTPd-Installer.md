@@ -24,7 +24,7 @@ Edit /etc/vsftpd.conf manually for extended options in the meantime especially S
 * **IPv6 Listen Address (Default:None)** (Optional) Add an IPv6 address usually the main server IP or if a domain is using a dedicated IP then use that to connect. If IPv6 disabled this doesn't do anything.
 * **Show/Hide dot(.) Files (Default:Hidden)** Show or Hide dot(.) files like .htaccess .bashrc etc. This adds a layer of security but also can be counterproductive as many frameworks, git applications, etc use dot(.) files(.env .gitignore .travis.yml etc.) for configuration and the user does need access to them. Use at your discretion.
 * **Enable Anonymous FTP (Default:Disabled)** Enable/Disable anonymous FTP logins. Enabling this feature is a security risk and should be avoided. If allowing this then make sure to edit settings manually for anonymous access.
-* **Enable SSL (Default:Disabled)** Enable/Disable SSL connections, make sure to add a cert and key for this to work properly. Users must connect via SSL (AUTH SSL) explicit or SSL/TLS (AUTH TLS) explicit on port of choice
+* **Enable SSL (Default:Disabled)** Enable/Disable SSL connections, make sure to add a cert and key for this to work properly. Users must connect via SSL (AUTH SSL) explicit or SSL/TLS (AUTH TLS) explicit on port of choice. Manually edit vsftpd.conf for exhaustive list of SSL options.
 * **Set SSL Cert path** Add a custom SSL .pem file, only works on SSL enabled server.
 * **Set SSL Key path** Add a custom SSL .key file, only works on SSL enabled server.
 
