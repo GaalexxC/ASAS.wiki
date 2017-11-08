@@ -1,10 +1,13 @@
 #### ASAS uses [vsFTPd](https://security.appspot.com/vsftpd.html) for its FTP server.
 
 - Main Menu
-1)  Install vsFTPd
-2)  Configure vsFTPd Settings
-3)  Backup Config (vsftpd.conf)
-4)  Remove vsFTPd (Config Saved)
-5)  Purge vsFTPd (Wipe Clean)
-6)  Return to Main Menu
-7)  Exit
+   - [Install vsFTPd](#Install-vsFTPd)
+   - Configure vsFTPd Settings
+   - Backup Config (vsftpd.conf)
+   - Remove vsFTPd (Config Saved)
+   - Purge vsFTPd (Wipe Clean)
+   - Return to Main Menu
+   - Exit
+
+###Install vsFTPd
+This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers.
