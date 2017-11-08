@@ -33,8 +33,10 @@ Edit /etc/vsftpd.conf manually for extended options in the meantime especially S
 * **Enable SSL (Default:Disabled)** Enable/Disable SSL connections, make sure to add a cert and key for this to work properly. Users must connect via SSL (AUTH SSL) explicit or SSL/TLS (AUTH TLS) explicit on port of choice. Manually edit vsftpd.conf for exhaustive list of SSL options.
 
 * **Set SSL Cert path** Add a custom SSL .pem file, only works on SSL enabled server.
+Full path IE: /etc/ssl/certs/vsftpd.pem
 
 * **Set SSL Key path** Add a custom SSL .key file, only works on SSL enabled server.
+Full path IE: /etc/ssl/private/vsftpd.key
 
 ### Backup Config
 
