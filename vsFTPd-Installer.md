@@ -16,15 +16,25 @@ This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.
 
 ### Configure vsFTPd Settings
 
-This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers.
+Basic vsFTPd settings that admin can edit/change from installer
+
+* Server Listening Port (Default:23452)
+* IPv4 Listen Address (Default:None)
+* Enable IPv6 Listen (Default:Disabled)
+* IPv6 Listen Address (Default:None)
+* Show/Hide dot(.) Files (Default:Hidden)
+* Enable Anonymous FTP (Default:Disabled)
+* Enable SSL (Default:Disabled)
+* Set SSL Cert path
+* Set SSL Key path
 
 ### Backup Config
 
-This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers.
+Create a backup of vsftpd.conf useful after configuring/changing settings or when deciding to purge vsFTPd. Backup will be placed in the scripts /backups directory (created if doesn't exist).
 
 ### Remove vsFTPd
 
-This removes the vsFTPd application from system but preserves vsftpd.conf and logs, as well as application service files and some other leftovers.if using this option you can reinstall vsFTPd and it will use your prior vsftpd.conf settings.
+This removes the vsFTPd application from system but preserves vsftpd.conf and logs, as well as application service files and some other leftovers. If using this option you can reinstall vsFTPd and it will use your prior vsftpd.conf settings.
 
 ### Purge vsFTPd
 
