@@ -23,7 +23,16 @@
   * Code cleanup
 
 ##### PHP Installer
-- 80% as of 11/08/17
+- 90% functional as of 11/08/17
+- Completed for Ubuntu 16.x and 17.x
+- Completed for Debian 8.x and 9.x
+- Installer/Uninstaller Complete
+- PHP 7.2 installer completed
+- No Configurations via ASAS, manual php.ini edit only >> In Progress
+
+* ToDo
+  * Configuration settings (php.ini)
+  * Code cleanup
 
 ##### MySQL Installer
 - 5% as of 11/06/17
