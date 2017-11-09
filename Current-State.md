@@ -33,13 +33,27 @@
 
 * ToDo
   * Configuration settings (php.ini)
+  * Functionalize
+  * Optimize
   * Code cleanup
 
 ##### User / Domain Creator
-- 0% as of 11/08/17
+- 15% as of 11/08/17
+
+* ToDo
+  * Menu / Configuration Menu
+  * Functionalize
+  * Optimize
+  * Code cleanup
 
 ##### MySQL Installer
-- 5% as of 11/06/17
+- 15% as of 11/08/17
+
+* ToDo
+  * Menu / Configuration Menu
+  * Functionalize
+  * Optimize
+  * Code cleanup
 
 ##### vsFTPd Installer
 - 100% functional as of 11/07/17
@@ -48,12 +62,19 @@
 - All functions working properly
 
 * ToDo
-  * Add more configuration settings in future
+  * Menu / Configuration Menu
+  * Functionalize
   * Optimize
   * Code cleanup
 
 ##### Bind9 Installer
-- 0% as of 11/06/17
+- 15% as of 11/08/17
+
+* ToDo
+  * Menu / Configuration Menu
+  * Functionalize
+  * Optimize
+  * Code cleanup
 
 ##### Mail Server Installer
 - 0% as of 11/06/17
