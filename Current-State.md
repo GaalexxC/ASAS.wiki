@@ -77,7 +77,13 @@
   * Code cleanup
 
 ##### Mail Server Installer
-- 0% as of 11/06/17
+- 15% as of 11/09/17
+
+* ToDo
+  * Menu / Configuration Menu
+  * Functionalize
+  * Optimize
+  * Code cleanup
 
 ##### Security Tools
 - 0% as of 11/08/17
