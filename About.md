@@ -28,7 +28,7 @@ The script is so complete that you can add a new user/domain (using script) and 
    * PHP 7.2 (NEW 11/08/17)
    * PHP 7.1 (Recommended)
    * PHP 7.0
-   * PHP 5.6
+   * ~~PHP 5.6~~ (Dropped during development 11/09/17)
    * Configure PHP Settings
    * Backup Config (php.ini)
    * Remove PHP (Preserves Configurations)
