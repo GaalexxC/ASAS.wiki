@@ -3,6 +3,7 @@
 ##### ASAS Script
 - System Detect/Checks 100% functional
 - ASAS System Installer 100% functional
+- ASAS System Compiler 100% functional
 - ASAS System Updater  100% functional
 
 * ToDo
