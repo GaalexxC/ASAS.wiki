@@ -38,7 +38,7 @@
   * Code cleanup
 
 ##### User / Domain Creator
-- 50% as of 11/09/17
+- 50% functional as of 11/09/17
 
 * ToDo
   * Menu / Configuration Menu
@@ -47,7 +47,7 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 15% as of 11/08/17
+- 15% functional as of 11/08/17
 
 * ToDo
   * Menu / Configuration Menu
@@ -68,7 +68,7 @@
   * Code cleanup
 
 ##### Bind9 Installer
-- 15% as of 11/08/17
+- 15% functional as of 11/08/17
 
 * ToDo
   * Menu / Configuration Menu
@@ -77,7 +77,7 @@
   * Code cleanup
 
 ##### Mail Server Installer
-- 15% as of 11/09/17
+- 15% functional as of 11/09/17
 
 * ToDo
   * Menu / Configuration Menu
@@ -86,7 +86,7 @@
   * Code cleanup
 
 ##### Security Tools
-- 15% as of 11/09/17
+- 15% functional as of 11/09/17
 
 * ToDo
   * Menu / Configuration Menu
@@ -95,7 +95,7 @@
   * Code cleanup
 
 ##### System Tools
-- 15% as of 11/09/17
+- 15% functional as of 11/09/17
 
 * ToDo
   * Menu / Configuration Menu
