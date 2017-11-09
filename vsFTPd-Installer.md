@@ -12,7 +12,7 @@
 
 ### Install vsFTPd
 
-This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers. vsftpd.conf is updated with new releases, if applicable, staying in line with new efficiency and/or security settings.
+This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.conf and replaces it with our optimized version. We simply add additional security/optimization settings otherwise it is identical to maintainers. The vsftpd.conf will be updated with new software releases, if applicable, staying in line with new efficiency and/or security settings.
 
 ### Configure vsFTPd Settings
 
