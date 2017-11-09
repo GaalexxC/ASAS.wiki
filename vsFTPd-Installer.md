@@ -1,5 +1,5 @@
-#### ASAS uses [vsFTPd](https://security.appspot.com/vsftpd.html) for its FTP server.
-~ Current Version in use: _**vsftpd-3.0.3**_
+#### ASAS uses [vsFTPd](https://security.appspot.com/vsftpd.html) for its FTP server ~ version in use: _**vsftpd-3.0.3**_
+***
 
 - Main Menu
    - [Install vsFTPd](#install-vsftpd)
