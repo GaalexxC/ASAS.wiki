@@ -38,7 +38,7 @@
   * Code cleanup
 
 ##### User / Domain Creator
-- 15% as of 11/08/17
+- 50% as of 11/09/17
 
 * ToDo
   * Menu / Configuration Menu
