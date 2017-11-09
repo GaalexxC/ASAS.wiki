@@ -16,16 +16,16 @@ This installs vsFTPd via apt it also creates a backup of the maintainers vsftpd.
 
 ### Configure vsFTPd Settings
 
-Basic vsFTPd settings that admin can edit/change from installer. I plan to add some more in future.
+Basic vsFTPd settings that admin can edit/change from installer. More to be added some point in future.
 Edit /etc/vsftpd.conf manually for extended options in the meantime especially SSL settings.
 
-* **Server Listening Port (Default:23452)** By default I have altered the port to 23452 instead of 21 which is insecure. Always use a non standard port, something high above 22000 if possible.
+* **Server Listening Port (Default:23452)** By default connection port is 23452 instead of 21 which is insecure. Always use a non standard port, something high anything above 20000 if possible.
 
-* **IPv4 Listen Address (Default:None)** (Optional) Add an IPv4 address usually the main server IP or if a domain is using a dedicated IP then use that to connect. If IPv6 enabled this doesn't do anything.
+* **IPv4 Listen Address (Default:None)** (Optional) Default is blank. Add an IPv4 address usually the main server IP or if a domain is using a dedicated IP then use that to connect. If IPv6 enabled this doesn't do anything.
 
 * **Enable IPv6 Listen (Default:Disabled)** By default I enabled IPv4 listen only but this can be edited simply by enabling via Enable IPv6 Listen. When IPv6 enabled it will listen on both IPv4 and IPv6.
 
-* **IPv6 Listen Address (Default:None)** (Optional) Add an IPv6 address usually the main server IP or if a domain is using a dedicated IP then use that to connect. If IPv6 disabled this doesn't do anything.
+* **IPv6 Listen Address (Default:None)** (Optional) Default is blank. Add an IPv6 address usually the main server IP or if a domain is using a dedicated IP then use that to connect. If IPv6 disabled this doesn't do anything.
 
 * **Show/Hide dot(.) Files (Default:Hidden)** Show or Hide dot(.) files like .htaccess .bashrc etc. This adds a layer of security but also can be counterproductive as many frameworks, git applications, etc use dot(.) files(.env .gitignore .travis.yml etc.) for configuration and the user does need access to them. Use at your discretion.
 
