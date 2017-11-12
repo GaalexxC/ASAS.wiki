@@ -38,10 +38,12 @@
   * Code cleanup
 
 ##### User / Domain Creator
-- 95% functional as of 11/12/17
-- Completed for Ubuntu 16.x and 17.x
+- 90% functional as of 11/12/17
+- 100% localhost create
+- 20% domain host create
 
 * ToDo
+  * Directory backups
   * Optimize
   * Code cleanup
 
