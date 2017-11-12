@@ -38,11 +38,10 @@
   * Code cleanup
 
 ##### User / Domain Creator
-- 75% functional as of 11/11/17
+- 95% functional as of 11/12/17
+- Completed for Ubuntu 16.x and 17.x
 
 * ToDo
-  * ~~Menu / Configuration Menu~~ 100%
-  * Functionalize 75%
   * Optimize
   * Code cleanup
 
