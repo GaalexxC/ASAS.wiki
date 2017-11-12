@@ -38,11 +38,11 @@
   * Code cleanup
 
 ##### User / Domain Creator
-- 50% functional as of 11/09/17
+- 75% functional as of 11/11/17
 
 * ToDo
-  * Menu / Configuration Menu
-  * Functionalize
+  * ~~Menu / Configuration Menu~~ 100%
+  * Functionalize 75%
   * Optimize
   * Code cleanup
 
