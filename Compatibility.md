@@ -10,6 +10,8 @@
   * Ubuntu 17.04
   * **LIMITED!** Ubuntu 17.10 (Nginx Source Compile Only! Stable and Mainline repos not available yet from Nginx)
   * Ubuntu 16.10, 15.10, and 15.04, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
+** Early Stages of testing
+  * Ubuntu Server 18.04 LTS (Bionic Beaver)
   * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
 
 More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/Releases)
