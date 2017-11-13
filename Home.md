@@ -14,6 +14,9 @@ Further info on the requirements can be found [here](https://github.com/GaalexxC
 - **Ubuntu Server Images 16.x / 17.x (Fully tested)**
 - **Debian (netinst as server) Images 8.x / 9.x (Fully tested)**
 
+** Early Stages of testing
+- **Ubuntu Server 18.04 LTS (Bionic Beaver)**
+
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
 #### Nginx Support
