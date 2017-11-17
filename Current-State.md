@@ -40,7 +40,7 @@
 ##### User / Domain Creator
 - 90% functional as of 11/12/17
 - 100% localhost create
-- 20% domain host create
+- 100% domain host create
 
 * ToDo
   * Directory backups
