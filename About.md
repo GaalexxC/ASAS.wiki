@@ -44,8 +44,10 @@ The script is so complete that you can add a new user/domain (using script) and 
 
 * Bind9 DNS Installer (Configure-Secure)
    * Install and Configure Bind9
-   * Optimize and secure DNS server
-   * Add New Domain
+   * Optimize and Secure
+   * Configure bind Settings
+   * Add New Domain / Zone
+   * Edit Domain / Zone
    * Remove Bind9 (Preserves Configurations)
    * Purge Bind9 (Wipe Clean)
 
