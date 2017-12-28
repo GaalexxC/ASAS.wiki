@@ -11,8 +11,8 @@
   * Remove whiptail check?
 
 ##### Nginx Installer
-- 100% functional as of 10/11/17
-- Completed for Ubuntu 16.04 and 17.04
+- 100% functional as of 12/27/17
+- Completed for Ubuntu 16.04 and 17.04/17.10
 - Ubuntu 17.10 Nginx source build only (No official repos for stable or mainline available yet)
 - Completed for Debian 8.x and 9.x
 - All functions working properly
@@ -24,16 +24,14 @@
   * Code cleanup
 
 ##### PHP Installer
-- 95% functional as of 11/08/17
+- 100% functional as of 12/27/17
 - Completed for Ubuntu 16.x and 17.x
 - Completed for Debian 8.x and 9.x
 - Installer/Uninstaller Complete
 - PHP 7.2 installer completed
-- Configurations Menu >> In Progress
+- Configurations Complete
 
 * ToDo
-  * Configuration settings (php.ini)
-  * Functionalize
   * Optimize
   * Code cleanup
 
@@ -48,7 +46,8 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 15% functional as of 11/08/17
+- 50% functional as of 12/27/17
+- Percona Server updated Ubuntu 16x/17x and Debian 8x/9x
 
 * ToDo
   * Menu / Configuration Menu
@@ -63,8 +62,6 @@
 - All functions working properly
 
 * ToDo
-  * Menu / Configuration Menu
-  * Functionalize
   * Optimize
   * Code cleanup
 
