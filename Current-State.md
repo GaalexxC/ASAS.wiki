@@ -8,7 +8,7 @@
 
 * ToDo
   * Improve upon, simplify while extending code.
-  * Remove whiptail check?
+  * Remove whiptail check? (updated 12/27 - Silent for installed)
 
 ##### Nginx Installer
 - 100% functional as of 12/27/17
