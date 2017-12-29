@@ -1,4 +1,4 @@
-# 60% Towards 1st Beta Release
+# 70% Towards 1st Beta Release
 
 ##### ASAS Script
 - System Detect/Checks 100% functional
@@ -46,7 +46,7 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 50% functional as of 12/27/17
+- 70% functional as of 12/27/17
 - Percona Server updated Ubuntu 16x/17x and Debian 8x/9x
 
 * ToDo
