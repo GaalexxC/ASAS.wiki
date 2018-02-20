@@ -24,7 +24,7 @@ Further info on compatibility can be found [here](https://github.com/GaalexxC/AS
    - nginx-1.13.8
    - openssl-1.1.0g
 
-#### PHP Support
+#### PHP Support *Updated 12/28/17*
 - Installer supports latest versions PHP 7.0, 7.1, and 7.2
 - _**New**_ PHP 7.2 support as of 11/08/17 (php7.2-mcrypt deprecated and not installed by default)
 - **_PHP 5.6 removed as PHP 7.x should be in standard production use now as of 11/08/17_**
