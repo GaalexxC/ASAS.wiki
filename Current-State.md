@@ -13,12 +13,10 @@
 ##### Nginx Installer
 - 100% functional as of 12/27/17
 - Completed for Ubuntu 16.04 and 17.04/17.10
-- Ubuntu 17.10 Nginx source build only (No official repos for stable or mainline available yet)
 - Completed for Debian 8.x and 9.x
 - All functions working properly
 
 * ToDo
-  * PPA:nginx for 17.10? Unofficial development releases waiting a bit more for the officials.
   * Definitely have to optimize code bit more
   * Combining some functions/operations still possible
   * Code cleanup
