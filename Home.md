@@ -19,8 +19,10 @@ Further info on the requirements can be found [here](https://github.com/GaalexxC
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
-#### Nginx Support
+#### Nginx Support *Updated 02/19/18*
 - Installer supports latest Nginx stable, mainline, and source builds
+   - nginx-1.13.8
+   - openssl-1.1.0g
 
 #### PHP Support
 - Installer supports latest versions PHP 7.0, 7.1, and 7.2
