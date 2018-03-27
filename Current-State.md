@@ -1,4 +1,4 @@
-# 70% Towards 1st Beta Release
+# 75% Towards 1st Beta Release
 
 ##### ASAS Script
 - System Detect/Checks 100% functional
