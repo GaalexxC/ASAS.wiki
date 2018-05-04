@@ -24,8 +24,8 @@
   * Code cleanup
 
 ##### PHP Installer
-- 100% functional as of 12/27/17
-- Completed for Ubuntu 16.x and 17.x
+- 100% functional as of 05/04/18
+- Completed for Ubuntu 16.x, 17.x and 18.x
 - Completed for Debian 8.x and 9.x
 - Installer/Uninstaller Complete
 - PHP 7.2 installer completed
@@ -56,8 +56,8 @@
   * Code cleanup
 
 ##### vsFTPd Installer
-- 100% functional as of 11/07/17
-- Completed for Ubuntu 16.x and 17.x
+- 100% functional as of 05/04/18
+- Completed for Ubuntu 16.x, 17.x and 18.x
 - Completed for Debian 8.x and 9.x
 - All functions working properly
 
