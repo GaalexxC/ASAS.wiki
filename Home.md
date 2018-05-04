@@ -10,18 +10,15 @@ ASAS requires several small applications to function properly. I tried my best t
 
 Further info on the requirements can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
-#### OS Compatibility
-- **Ubuntu Server Images 16.x / 17.x (Fully tested)**
+#### OS Compatibility *Updated 05/04/18*
+- **Ubuntu Server Images 16.x / 17.x / 18.x (Fully tested)**
 - **Debian (netinst as server) Images 8.x / 9.x (Fully tested)**
-
-** Early Stages of testing
-- **Ubuntu Server 18.04 LTS (Bionic Beaver)**
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
-#### Nginx Support *Updated 03/27/18*
+#### Nginx Support *Updated 05/04/18*
 - Installer supports latest Nginx stable, mainline, and source builds
-   - nginx-1.13.10
+   - nginx-1.13.12
    - openssl-1.1.0h
 
 #### PHP Support *Updated 12/28/17*
