@@ -16,7 +16,6 @@
    * [Diffie-Hellman](https://github.com/GaalexxC/ASAS/wiki/Diffie-Hellman)
    * [Nginx Uninstall](https://github.com/GaalexxC/ASAS/wiki/Nginx-Uninstall)
 * [PHP](https://github.com/GaalexxC/ASAS/wiki/PHP)
-   * [PHP 5.6](https://github.com/GaalexxC/ASAS/wiki/PHP-56)
    * [PHP 7.0](https://github.com/GaalexxC/ASAS/wiki/PHP-70)
    * [PHP 7.1](https://github.com/GaalexxC/ASAS/wiki/PHP-71)
    * [PHP 7.2](https://github.com/GaalexxC/ASAS/wiki/PHP-72)
