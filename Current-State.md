@@ -11,8 +11,8 @@
   * Remove whiptail check? (updated 12/27 - Silent for installed)
 
 ##### Nginx Installer
-- 100% functional/updated as of 05/04/18
-   - nginx-1.13.12
+- 100% functional/updated as of 08/02/18
+   - nginx-1.15.2
    - openssl-1.1.0h
 - Completed for Ubuntu 16.x 17.x 18.x
 - Completed for Debian 8.x and 9.x
@@ -46,8 +46,8 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 70% functional as of 12/27/17
-- Percona Server updated Ubuntu 16x/17x and Debian 8x/9x
+- 70% functional as of 08/02/18
+- Percona Server updated Ubuntu 16x/17x/18x and Debian 8x/9x
 
 * ToDo
   * Menu / Configuration Menu
