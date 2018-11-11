@@ -1,4 +1,4 @@
-# 75% Towards Stable Release
+# 80% Towards Stable Release
 
 ##### ASAS Script
 - System Detect/Checks 100% functional
