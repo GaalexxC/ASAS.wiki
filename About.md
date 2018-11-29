@@ -18,12 +18,16 @@ The script is so complete that you can add a new user/domain (using script) and 
 * Nginx Installer (Stable/Mainline/Compiled)
    * Nginx Latest Mainline (Recommended)
    * Nginx Latest Stable
-   * Build Nginx source with Openssl
-   * Remove Nginx (Preserves Configurations
+   * Build Nginx source with OpenSSL (Advanced)
+   * Configure Nginx Settings (Advanced)
+   * View Debug Log
+   * View Error Log
+   * View Nginx Server Log
+   * Remove Nginx (Preserves Configurations)
    * Purge Nginx (Wipe Clean)
    * Clean Source Build (Archives Configurations)
-   * Generate 2048bit Diffie-Hellman (Required for Nginx SSL/TLS)
-   * Generate 4096bit Diffie-Hellman (Required for Nginx SSL/TLS) NEW! (11/28/18)
+   * Generate 2048bit Diffie-Hellman (Required for SSL/TLS)
+   * Generate 4096bit Diffie-Hellman (Required for SSL/TLS) NEW! (11/28/18)
 
 * PHP Installer (PHP7+)
    * PHP 7.2 (Recommended default)
