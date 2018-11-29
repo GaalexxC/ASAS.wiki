@@ -11,9 +11,9 @@
   * Remove whiptail check? (updated 12/27 - Silent for installed)
 
 ##### Nginx Installer
-- 100% functional/updated as of 10/28/18
-   - nginx-1.15.5
-   - openssl-1.1.0i
+- 100% functional/updated as of 11/28/18
+   - nginx-1.15.7
+   - openssl-1.1.0j
 - Completed for Ubuntu 16.x 17.x 18.x
 - Completed for Debian 8.x and 9.x
 - All functions working properly
