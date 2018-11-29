@@ -23,10 +23,11 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Purge Nginx (Wipe Clean)
    * Clean Source Build (Archives Configurations)
    * Generate 2048bit Diffie-Hellman (Required for Nginx SSL/TLS)
+   * Generate 4096bit Diffie-Hellman (Required for Nginx SSL/TLS) NEW! (11/28/18)
 
 * PHP Installer (PHP7+)
-   * PHP 7.2 (NEW 11/08/17)
-   * PHP 7.1 (Recommended)
+   * PHP 7.2 (Recommended default)
+   * PHP 7.1
    * PHP 7.0
    * ~~PHP 5.6~~ (Dropped during development 11/09/17)
    * Configure PHP Settings
