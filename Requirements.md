@@ -6,7 +6,7 @@ For the most part everything needed is already installed by default on these Deb
 
 - **Required** _language-pack-en-base_ (Installed by default on Debian based systems) (Ubuntu bug: ppa:ondrej/php repo 'LANG=en_US.UTF-8' bug::https://github.com/oerdnj/deb.sury.org/issues/56 is patched in script)
 
-- **Required** _software-properties-common_ (apt repository manager for ppa:ondrej/php repo add)
+- **Required** _software-properties-common_ (apt repository manager for ppa:ondrej/php repo add) Not required/added for Bionic as PHP 7.2x is default and should be used as such.
 
 - **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
 
