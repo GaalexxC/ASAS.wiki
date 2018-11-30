@@ -18,6 +18,4 @@ For the most part everything needed is already installed by default on these Deb
 
 - **Optional** _sudo_ (Superuser secure) on Debian only for building Nginx from source (installed in Ubuntu by default)
 
-- **Optional** haveged (Remedy low-entropy conditions in the Linux random device that can occur under some workloads, especially on headless servers) Optional for Diffie-Hellman generation
-
 Dependencies will be installed by script automagically if applicable.
