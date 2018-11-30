@@ -10,7 +10,7 @@ For the most part everything needed is already installed by default on these Deb
 
 - **Optional** _build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev_ (Required for compiling Nginx with OpenSSL from source, only installed if using this option)
 
-- **Optional** [haveged](http://www.issihosts.com/haveged/) (Remedy low-entropy conditions in the Linux random device that can occur under some workloads, especially on headless servers) Optional for Diffie-Hellman generation
+- **Optional** [haveged](http://www.issihosts.com/haveged/) (Remedy low-entropy conditions in the Linux random device that can occur under some workloads, especially on headless servers) Beneficial in Diffie-Hellman generation
 
 #### Debian Specific
 
