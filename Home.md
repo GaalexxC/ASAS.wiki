@@ -1,5 +1,7 @@
 # ASAS Wiki
 
+![Nginx Compiler](https://devcu.com/assets/images/nginxbuild.PNG)
+
 Bash script that automates Nginx, PHP, MySQL, Bind9, vsFTPd, Mail Server(Postfix/Dovecot), and User/Domain setup in a couple minutes. For new/fresh servers, existing servers, and local servers (development IE Win 10 Hyper-V). Includes security and system tools for a safe and efficient server environment. [Full Details](https://github.com/GaalexxC/ASAS/wiki/About)
 
 #### Version
