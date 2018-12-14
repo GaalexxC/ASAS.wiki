@@ -48,11 +48,13 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Purge MySQL (Wipe Clean)
 
 * Bind9 DNS Installer (Configure-Secure)
-   * Install and Configure Bind9
-   * Optimize and Secure
-   * Configure bind Settings
-   * Add New Domain / Zone
-   * Edit Domain / Zone
+   * Install Bind9
+   * Configure Named Conf
+   * Configure Named Local
+   * Configure Named Options
+   * Configure Domain Zones
+   * Configure DNSSEC
+   * Backup Config ()
    * Remove Bind9 (Preserves Configurations)
    * Purge Bind9 (Wipe Clean)
 
