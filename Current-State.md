@@ -1,4 +1,4 @@
-# 80% Towards Stable Release
+# 85% Towards Stable Release
 
 ##### ASAS Script
 - System Detect/Checks 100% functional
@@ -66,7 +66,7 @@
   * Code cleanup
 
 ##### Bind9 Installer
-- 15% functional as of 11/08/17
+- 25% functional as of 12/14/18
 
 * ToDo
   * Menu / Configuration Menu
@@ -75,7 +75,7 @@
   * Code cleanup
 
 ##### Mail Server Installer
-- 15% functional as of 11/09/17
+- 25% functional as of 12/14/18
 
 * ToDo
   * Menu / Configuration Menu
