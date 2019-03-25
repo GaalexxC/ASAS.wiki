@@ -20,13 +20,13 @@ Further info on compatibility can be found [here](https://github.com/GaalexxC/AS
 
 #### Nginx Support *Updated 11/28/18*
 - Installer supports latest Nginx stable, mainline, and source builds
-   - nginx-1.15.7
-   - openssl-1.1.0j
+   - nginx-1.15.9
+   - openssl-1.1.1b
 
 #### PHP Support *Updated 12/28/17*
 - Installer supports latest versions PHP 7.0, 7.1, and 7.2
 - _**New**_ PHP 7.2 support as of 11/08/17 (php7.2-mcrypt deprecated and not installed by default)
 - **_PHP 5.6 removed as PHP 7.x should be in standard production use now as of 11/08/17_**
 
-#### MySQL Support *Updated 02/02/18*
+#### MySQL Support *Updated 03/25/19*
 - Installer supports latest stable/release versions Percona, MariaDB, and Oracle MySQL servers
