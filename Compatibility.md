@@ -9,6 +9,7 @@
   * Ubuntu 17.04
   * Ubuntu 17.10
   * Ubuntu 18.04
+  * Ubuntu 18.10
   * Ubuntu 16.10, 15.10, and 15.04, although compatible, have reached EOL status and I strongly suggest not using these OS's in any environments.
   * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
 
