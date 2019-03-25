@@ -6,9 +6,9 @@ _Running containers on Win 10 Hyper-V (8.2)_
 
 **Used a pretty standard, ho hum partitioning (50GB containers)**
 - 20GB    ext4 /    sda2
-- 20GB    swap
-- 250MB   ext4 /boot sda1
-- 9.75GB ext4 /home sda4
+- 4GB    swap
+- 400MB   ext4 /boot sda1
+- 26GB ext4 /home sda4
 
 No UFEI support on the test box so no efi boot partition was created
 
@@ -16,6 +16,8 @@ No UFEI support on the test box so no efi boot partition was created
 - ~~ubuntu-14.04.5-server-amd64~~ No longer supported (EOL Status)
 - ubuntu-16.04.3-server-amd64
 - ubuntu-17.04-server-amd64
+- ubuntu-17.10-server-amd64
+- ubuntu-18.04-server-amd64
 - ubuntu-17.10-server-amd64 (Limited)
 
 I did test on Ubuntu 15.x series as well and the script should work fine but since 15.x series has reached EOL it is not supported by me and in all honesty shouldn't be used for any environments. Upgrade its the smart thing to do.
