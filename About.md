@@ -27,7 +27,8 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Purge Nginx (Wipe Clean)
    * Clean Source Build (Archives Configurations)
    * Generate 2048bit Diffie-Hellman (Required for SSL/TLS)
-   * Generate 4096bit Diffie-Hellman (Required for SSL/TLS) **NEW! (11/28/18)**
+   * Generate 4096bit Diffie-Hellman (Required for SSL/TLS) **Added (11/28/18)**
+   * TLS v1.3 Support **Added (03/07/19)**
 
 * PHP Installer (PHP7+)
    * PHP 7.2 (Recommended default)
