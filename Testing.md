@@ -18,7 +18,7 @@ No UFEI support on the test box so no efi boot partition was created
 - ubuntu-17.04-server-amd64
 - ubuntu-17.10-server-amd64
 - ubuntu-18.04-server-amd64
-- ubuntu-17.10-server-amd64 (Limited)
+- ubuntu-18.10-server-amd64 (Limited)
 
 I did test on Ubuntu 15.x series as well and the script should work fine but since 15.x series has reached EOL it is not supported by me and in all honesty shouldn't be used for any environments. Upgrade its the smart thing to do.
 
