@@ -42,7 +42,7 @@ The script is so complete that you can add a new user/domain (using script) and 
 
 * MySQL Installer (Percona-MariaDB-Oracle)
    * Percona MySQL Server 5.7 (Recommended)
-   * MariaDB MySQL Server 10.2
+   * MariaDB MySQL Server 10.3
    * Oracle MySQL Server 5.7
    * Optimize and Secure my.cnf (Recommended)
    * Remove MySQL (Preserves Configurations)
