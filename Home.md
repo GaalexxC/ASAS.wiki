@@ -12,21 +12,21 @@ ASAS requires several small applications to function properly. I tried my best t
 
 Further info on the requirements can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
-#### OS Compatibility *Updated 05/04/18*
-- **Ubuntu Server Images 16.x / 17.x / 18.x (Fully tested)**
-- **Debian (netinst as server) Images 8.x / 9.x (Fully tested)**
+#### OS Compatibility *Updated 02/20/2020*
+- **Ubuntu Server Images 18.x / 19.x (Fully tested)**
+- **Debian (netinst as server) Images 9.x (Fully tested)**
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
-#### Nginx Support *Updated 04/28/19*
+#### Nginx Support *Updated 02/20/2020*
 - Installer supports latest Nginx stable, mainline, and source builds
-   - nginx-1.15.12
-   - openssl-1.1.1b
+   - nginx-1.17.8
+   - openssl-1.1.1d
 
-#### PHP Support *Updated 12/28/17*
-- Installer supports latest versions PHP 7.0, 7.1, and 7.2
-- _**New**_ PHP 7.2 support as of 11/08/17 (php7.2-mcrypt deprecated and not installed by default)
-- **_PHP 5.6 removed as PHP 7.x should be in standard production use now as of 11/08/17_**
+#### PHP Support *Updated 02/20/2020*
+- Installer supports latest versions PHP 7.4, 7.3, and 7.2
+- _**New**_ PHP 7.4 support as of  02/20/2020* (php-mcrypt deprecated and not installed by default)
+- **_PHP 7.0 and 7.1 removed as PHP 7.2+ should be in standard production use now as of 02/20/2020**
 
-#### MySQL Support *Updated 03/25/19*
-- Installer supports latest stable/release versions Percona, MariaDB, and Oracle MySQL servers
+#### MySQL Support *Updated 02/20/2020*
+- Installer supports latest stable/release versions Percona mySQL 8, MariaDB, and Oracle MySQL servers
