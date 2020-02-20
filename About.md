@@ -31,17 +31,17 @@ The script is so complete that you can add a new user/domain (using script) and 
    * TLS v1.3 Support **Added (03/07/19)**
 
 * PHP Installer (PHP7+)
-   * PHP 7.2 (Recommended default)
-   * PHP 7.1
-   * PHP 7.0
-   * ~~PHP 5.6~~ (Dropped during development 11/09/17)
+   * PHP 7.4 (Recommended default)
+   * PHP 7.3
+   * PHP 7.2
+   * ~~PHP 7.0/7.1 ~~ (Dropped 02/20/2020)
    * Configure PHP Settings
    * Backup Config (php.ini)
    * Remove PHP (Preserves Configurations)
    * Purge PHP (Wipe Clean)
 
 * MySQL Installer (Percona-MariaDB-Oracle)
-   * Percona MySQL Server 5.7 (Recommended)
+   * Percona MySQL Server 8.18 (Recommended)
    * MariaDB MySQL Server 10.3
    * Oracle MySQL Server 5.7
    * Optimize and Secure my.cnf (Recommended)
