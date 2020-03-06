@@ -11,11 +11,11 @@
   * Remove whiptail check? (updated 12/27 - Silent for installed)
 
 ##### Nginx Installer
-- 100% functional/updated as of 04/28/19
-   - nginx-1.15.12
-   - openssl-1.1.1b
-- Completed for Ubuntu 16.x 17.x 18.x
-- Completed for Debian 8.x and 9.x
+- 100% functional/updated as of 03/06/20
+   - nginx-1.17.9
+   - openssl-1.1.1d
+- Completed for Ubuntu 18+
+- Completed for Debian 9+
 - All functions working properly
 
 * ToDo
@@ -24,11 +24,11 @@
   * Code cleanup
 
 ##### PHP Installer
-- 100% functional as of 05/04/18
-- Completed for Ubuntu 16.x, 17.x and 18.x
-- Completed for Debian 8.x and 9.x
+- 100% functional as of 03/06/20
+- Completed for Ubuntu 18+
+- Completed for Debian 9+
 - Installer/Uninstaller Complete
-- PHP 7.2 installer completed
+- PHP 7.4 installer completed
 - Configurations Complete
 
 * ToDo
@@ -46,8 +46,8 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 90% functional as of 04/28/19
-- Percona Server repo updated Ubuntu 16x/17x/18x and Debian 8x/9x
+- 90% functional as of 03/06/20
+- Percona MySQL 8 Server repo updated Ubuntu 16x/17x/18x and Debian 8x/9x
 
 * ToDo
   * Menu / Configuration Menu
@@ -57,8 +57,8 @@
 
 ##### vsFTPd Installer
 - 100% functional as of 05/04/18
-- Completed for Ubuntu 16.x, 17.x and 18.x
-- Completed for Debian 8.x and 9.x
+- Completed for Ubuntu 18+
+- Completed for Debian 9+
 - All functions working properly
 
 * ToDo
