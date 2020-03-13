@@ -47,7 +47,7 @@
 
 ##### MySQL Installer
 - 90% functional as of 03/06/20
-- Percona MySQL 8 Server repo updated Ubuntu 16x/17x/18x and Debian 8x/9x
+- Percona MySQL 8 Server repo updated Ubuntu 18+ and Debian 9+
 
 * ToDo
   * Menu / Configuration Menu
