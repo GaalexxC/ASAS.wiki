@@ -1,4 +1,4 @@
-# 85% Towards Stable Release
+# 90% Towards Stable Release
 
 ##### ASAS Script
 - System Detect/Checks 100% functional
@@ -46,7 +46,7 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 90% functional as of 08/09/20
+- 100% functional as of 08/09/20
 - Percona MySQL 8 Server repo updated Ubuntu 18+ and Debian 9+
 - MairiaDB MySQL 10.5 Server repo updated Ubuntu 18+ and Debian 9+
 - Oracle MySQL 8 Server repo updated Ubuntu 18+ and Debian 9+
