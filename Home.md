@@ -12,21 +12,21 @@ ASAS requires several small applications to function properly. I tried my best t
 
 Further info on the requirements can be found [here](https://github.com/GaalexxC/ASAS/wiki/Requirements)
   
-#### OS Compatibility *Updated 02/20/2020*
-- **Ubuntu Server Images 18.x / 19.x (Fully tested)**
+#### OS Compatibility *Updated 08/09/2020*
+- **Ubuntu Server Images 18.x / 19.x / 20.x (Fully tested)**
 - **Debian (netinst as server) Images 9.x (Fully tested)**
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
 #### Nginx Support *Updated 02/20/2020*
 - Installer supports latest Nginx stable, mainline, and source builds
-   - nginx-1.17.8
-   - openssl-1.1.1d
+   - nginx-1.19.1
+   - openssl-1.1.1g
 
 #### PHP Support *Updated 02/20/2020*
 - Installer supports latest versions PHP 7.4, 7.3, and 7.2
 - _**New**_ PHP 7.4 support as of  02/20/2020* (php-mcrypt deprecated and not installed by default)
 - **_PHP 7.0 and 7.1 removed as PHP 7.2+ should be in standard production use now as of 02/20/2020**
 
-#### MySQL Support *Updated 02/20/2020*
-- Installer supports latest stable/release versions Percona mySQL 8, MariaDB, and Oracle MySQL servers
+#### MySQL Support *Updated 08/09/2020*
+- Installer supports latest stable/release versions Percona MySQL 8x, MariaDB 10.5, and Oracle MySQL 8x servers
