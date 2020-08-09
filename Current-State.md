@@ -11,9 +11,9 @@
   * Remove whiptail check? (updated 12/27 - Silent for installed)
 
 ##### Nginx Installer
-- 100% functional/updated as of 03/06/20
-   - nginx-1.17.9
-   - openssl-1.1.1d
+- 100% functional/updated as of 08/09/20
+   - nginx-1.10.1
+   - openssl-1.1.1g
 - Completed for Ubuntu 18+
 - Completed for Debian 9+
 - All functions working properly
@@ -24,7 +24,7 @@
   * Code cleanup
 
 ##### PHP Installer
-- 100% functional as of 03/06/20
+- 100% functional as of 08/09/20
 - Completed for Ubuntu 18+
 - Completed for Debian 9+
 - Installer/Uninstaller Complete
@@ -36,7 +36,7 @@
   * Code cleanup
 
 ##### User / Domain Creator
-- 90% functional as of 11/12/17
+- 90% functional as of 08/09/20
 - 100% localhost create
 - 100% domain host create
 
@@ -46,8 +46,10 @@
   * Code cleanup
 
 ##### MySQL Installer
-- 90% functional as of 03/06/20
+- 90% functional as of 08/09/20
 - Percona MySQL 8 Server repo updated Ubuntu 18+ and Debian 9+
+- MairiaDB MySQL 10.5 Server repo updated Ubuntu 18+ and Debian 9+
+- Oracle MySQL 8 Server repo updated Ubuntu 18+ and Debian 9+
 
 * ToDo
   * Menu / Configuration Menu
