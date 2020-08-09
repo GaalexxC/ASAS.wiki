@@ -15,8 +15,8 @@
 More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/Releases)
 
 * **Debian Support**
-  * Debian 9
-  * Debian 9.1
+  * Debian 9.x
+  * Debian 10.x
   * Releases before Debian 8 do not support apt binary and therefore are incompatible.
 
 More info on Debian support and EOL can be found [here](https://wiki.debian.org/DebianReleases)
