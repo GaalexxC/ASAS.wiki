@@ -18,12 +18,12 @@ Further info on the requirements can be found [here](https://github.com/GaalexxC
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
-#### Nginx Support *Updated 02/20/2020*
+#### Nginx Support *Updated 08/09/2020*
 - Installer supports latest Nginx stable, mainline, and source builds
    - nginx-1.19.1
    - openssl-1.1.1g
 
-#### PHP Support *Updated 02/20/2020*
+#### PHP Support *Updated 08/09/2020*
 - Installer supports latest versions PHP 7.4, 7.3, and 7.2
 - _**New**_ PHP 7.4 support as of  02/20/2020* (php-mcrypt deprecated and not installed by default)
 - **_PHP 7.0 and 7.1 removed as PHP 7.2+ should be in standard production use now as of 02/20/2020**
