@@ -4,9 +4,9 @@ Install as root
 
 ```bash
 # cd /
-# wget https://github.com/GaalexxC/ASAS/releases/download/2.10/nginxdebian1129_ESMASTER.tar.gz
-# tar xvpfz nginxdebian1129_ESMASTER.tar.gz
-# rm /nginxdebian1129_ESMASTER.tar.gz
+# wget https://www.devcu.com/mediasrc/ASAS08092020_MASTER.tar.gz
+# tar xvpfz ASAS08092020_MASTER.tar.gz
+# rm /ASAS08092020_MASTER.tar.gz
 # cd /opt
 # ./auto_server.sh
 ```
