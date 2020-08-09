@@ -26,7 +26,7 @@ Further info on compatibility can be found [here](https://github.com/GaalexxC/AS
 #### PHP Support *Updated 08/09/2020*
 - Installer supports latest versions PHP 7.4, 7.3, and 7.2
 - _**New**_ PHP 7.4 support as of  02/20/2020* (php-mcrypt deprecated and not installed by default)
-- **_PHP 7.0 and 7.1 removed as PHP 7.2+ should be in standard production use now as of 02/20/2020**
+- _**PHP 7.0 and 7.1 removed as PHP 7.2+ should be in standard production use now as of 02/20/2020**_
 
 #### MySQL Support *Updated 08/09/2020*
 - Installer supports latest stable/release versions Percona MySQL 8x, MariaDB 10.5, and Oracle MySQL 8x servers
