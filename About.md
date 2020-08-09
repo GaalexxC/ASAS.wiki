@@ -41,9 +41,9 @@ The script is so complete that you can add a new user/domain (using script) and 
    * Purge PHP (Wipe Clean)
 
 * MySQL Installer (Percona-MariaDB-Oracle)
-   * Percona MySQL Server 8.18 (Recommended)
-   * MariaDB MySQL Server 10.3
-   * Oracle MySQL Server 5.7
+   * Percona MySQL Server 8x (Recommended)
+   * MariaDB MySQL Server 10x
+   * Oracle MySQL Server 8x
    * Optimize and Secure my.cnf (Recommended)
    * Remove MySQL (Preserves Configurations)
    * Purge MySQL (Wipe Clean)
