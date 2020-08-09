@@ -14,7 +14,7 @@ Further info on the requirements can be found [here](https://github.com/GaalexxC
   
 #### OS Compatibility *Updated 08/09/2020*
 - **Ubuntu Server Images 18.x / 19.x / 20.x (Fully tested)**
-- **Debian (netinst as server) Images 9.x (Fully tested)**
+- **Debian (netinst as server) Images 9.x / 10.x (Fully tested)**
 
 Further info on compatibility can be found [here](https://github.com/GaalexxC/ASAS/wiki/Compatibility)
 
