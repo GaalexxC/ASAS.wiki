@@ -9,6 +9,7 @@
   * Ubuntu 18.10
   * Ubuntu 19.04
   * Ubuntu 19.10
+  * Ubuntu 20.04
   * Releases before Ubuntu 14 do not support apt binary and therefore are incompatible.
 
 More info on Ubuntu support and EOL can be found [here](https://wiki.ubuntu.com/Releases)
