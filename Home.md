@@ -20,8 +20,8 @@ Further info on compatibility can be found [here](https://github.com/GaalexxC/AS
 
 #### Nginx Support *Updated 08/09/2020*
 - Installer supports latest Nginx stable, mainline, and source builds
-   - nginx-1.19.1
-   - openssl-1.1.1g
+   - nginx-1.19.6
+   - openssl-1.1.1i
 
 #### PHP Support *Updated 08/09/2020*
 - Installer supports latest versions PHP 7.4, 7.3, and 7.2
