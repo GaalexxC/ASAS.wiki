@@ -12,8 +12,8 @@
 
 ##### Nginx Installer
 - 100% functional/updated as of 12/25/20
-   - nginx-1.19.6
-   - openssl-1.1.1i
+   - nginx-1.21.4
+   - openssl-1.1.1l
 - Completed for Ubuntu 18+
 - Completed for Debian 9+
 - All functions working properly
